@@ -25,7 +25,7 @@ class Wai < Formula
   depends_on "git"
 
   def install
-    bin.install Dir["wai-*/wai"].first => "wai"
+    bin.install "wai"
   end
 
   test do
