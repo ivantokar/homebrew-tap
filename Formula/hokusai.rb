@@ -1,8 +1,8 @@
 class Hokusai < Formula
   desc "First-party CLI for Hokusai image operations and benchmarks"
   homepage "https://github.com/ivantokar/hokusai"
-  url "https://github.com/ivantokar/hokusai/releases/download/v2.2.1/hokusai-2.2.1-arm64-apple-darwin.tar.gz"
-  sha256 "29c6435a8840a498481a92fefca3ae4b3fe4db755fe1e5a65e5253429546c4fd"
+  url "https://github.com/ivantokar/hokusai/releases/download/v2.2.4/hokusai-2.2.4-arm64-apple-darwin.tar.gz"
+  sha256 "1c82921d8bb4968ff2b67596906970555468e99be6bcb4d4afdca9642788ed06"
   license "MIT"
 
   depends_on arch: :arm64
