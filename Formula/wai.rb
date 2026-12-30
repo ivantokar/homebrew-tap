@@ -1,24 +1,24 @@
 class Wai < Formula
   desc "Local-first Agent Change Inspector: links Git changes to coding-agent evidence"
   homepage "https://ivantokar.com/oss/wai/"
-  version "0.0.4"
+  version "0.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ivantokar/wai/releases/download/v0.0.4/wai-0.0.4-aarch64-apple-darwin.tar.gz"
-      sha256 "cccd24113b1ded4fd7ea9c17521be8f70f1852e068b62613b1d725d06d4b4a4c"
+      url "https://github.com/ivantokar/wai/releases/download/v0.1.0/wai-0.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6a53ea5eee3782d03725479eaaa9bf3e271ce657c70c44e70f00b92080e81f85"
     end
     on_intel do
-      url "https://github.com/ivantokar/wai/releases/download/v0.0.4/wai-0.0.4-x86_64-apple-darwin.tar.gz"
-      sha256 "d72cf30e1cf9c9b3319c3c163e647d0517af2d90ecaa3a323a539837603f1253"
+      url "https://github.com/ivantokar/wai/releases/download/v0.1.0/wai-0.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "971595bc066b75d7ab05e42e980fb79a33d1d6e93c4f83f33bbc2e9f7d81c420"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ivantokar/wai/releases/download/v0.0.4/wai-0.0.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "815d43c15b3091710d15539cde6ecc5ac4ea2e33d49af9f8d1dcd66020503b7f"
+      url "https://github.com/ivantokar/wai/releases/download/v0.1.0/wai-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4b8f68c1e0e744dae1acde98c0cfac4ae7074b20097893f7c8f91594e4056ad9"
     end
   end
 
@@ -29,6 +29,6 @@ class Wai < Formula
   end
 
   test do
-    assert_match "wai 0.0.4", shell_output("#{bin}/wai --version")
+    assert_match "wai 0.1.0", shell_output("#{bin}/wai --version")
   end
 end
